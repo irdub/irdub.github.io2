@@ -256,11 +256,19 @@ a:focus-visible{outline:3px solid #b8ffe0;outline-offset:4px}
 .section-heading::before{
   content:"";
   flex:0 0 5px;
-  width:5px;height:28px;
+  width:5px;
+  height:28px;
   border-radius:10px;
   background:#fff;
   box-shadow:0 0 16px rgba(255,255,255,.32);
 }
+
+@media(max-width:720px){
+  .section-heading::before{
+    margin-left:8px !important;
+  }
+}
+
 
 .section-heading h2{margin:0;font-size:21px;font-weight:900}
 
@@ -385,7 +393,11 @@ a:focus-visible{outline:3px solid #b8ffe0;outline-offset:4px}
 
 footer{padding:30px 0 8px;text-align:center;color:rgba(255,255,255,.78);font-size:12px}
 
+
 @media(max-width:720px){
+  .section-heading{
+    gap:15px;
+  }
   .page{width:min(100% - 22px,520px);padding-top:20px}
   .profile{padding:30px 16px 20px;border-radius:27px}
   .blogs{grid-template-columns:1fr;gap:12px}
@@ -410,6 +422,17 @@ footer{padding:30px 0 8px;text-align:center;color:rgba(255,255,255,.78);font-siz
 @media(prefers-reduced-motion:reduce){
   *,*::before,*::after{scroll-behavior:auto!important;transition:none!important}
 }
+  
+@media (max-width: 720px) {
+  .bio p a::before {
+    content: "\00a0";
+  }
+
+  .blog h3 {
+    word-spacing: 1px;
+  }
+}
+
 </style>
 </head>
 
@@ -425,17 +448,19 @@ footer{padding:30px 0 8px;text-align:center;color:rgba(255,255,255,.78);font-siz
     <div class="diamond" aria-hidden="true"></div>
   </div>
 
-  <h1 class="name">خاک پای همراهان IRDUB</h1>
+  <h1 class="name">سید محسن حسینی</h1>
   <div class="handle">@stingr</div>
 
   <div class="bio">
-    <div class="bio-title">خاک پای همراهان ایران دوبله</div>
-    <p>اگه امری داشتید این راه های ارتباطیه:</p>
+    <div class="bio-title">سلام من محسنم، حقیقتا زیاد اجتماعی نیستم زود شارژ اجتماعیم تموم میشه، لطفا اگه کارم دارید زود و مستقیم حرفتون رو بزنید</div>
+    <p>اگه کاری با من داشتید این راه های ارتباطیه:</p>
     <p>
-      تلگرام و سوپر اپلیکیشن روبیکا (پول دادن بهم بگم سوپر وگرنه سگ نمیگه):
+      تلگرام و سوپر اپلیکیشن روبیکا :
       <a href="https://t.me/imstingr" target="_blank" rel="noopener noreferrer">@imstingr</a>
     </p>
     <p>
+    (پول دادن بهم بگم سوپر وگرنه سگ نمیگه)
+    </p> <p>
       بله و ایتا که در زمان قطعی اینترنت بین المللی موجود می باشد:
       <a href="https://ble.ir/stingr" target="_blank" rel="noopener noreferrer">@stingr</a>
     </p>
@@ -445,7 +470,7 @@ footer{padding:30px 0 8px;text-align:center;color:rgba(255,255,255,.78);font-siz
 </header>
 
 <section class="section">
-  <div class="section-heading"><h2>وب‌سایت‌های من</h2></div>
+  <div class="section-heading"><h2> فعالیت های من  </h2></div>
 
   <div class="blogs">
 
@@ -458,7 +483,7 @@ footer{padding:30px 0 8px;text-align:center;color:rgba(255,255,255,.78);font-siz
       <div class="blog-info">
         <h3>کرنر مارکت | سامانه جامع مدیریت پیشنهادات و ارتباطات فوتبالی</h3>
         <div class="blog-role">مؤسس</div>
-        <div class="blog-count">۳۳ پست</div>
+        <div class="blog-count">متوقف شد ایده ام بخاطر مشکلات فنی</div>
       </div>
       <span class="blog-arrow" aria-hidden="true">‹</span>
     </a>
@@ -472,7 +497,7 @@ footer{padding:30px 0 8px;text-align:center;color:rgba(255,255,255,.78);font-siz
       <div class="blog-info">
         <h3>ایران دوبله | مرجع رسمی پادکست، دوبله، گویندگی و صدا</h3>
         <div class="blog-role">مدیر</div>
-        <div class="blog-count">۴۷۷ پست</div>
+        <div class="blog-count">۴۴۹۷۷ پست</div>
       </div>
       <span class="blog-arrow" aria-hidden="true">‹</span>
     </a>
@@ -486,7 +511,7 @@ footer{padding:30px 0 8px;text-align:center;color:rgba(255,255,255,.78);font-siz
       <div class="blog-info">
         <h3>زند لیگ | بزرگترین لیگ مجازی فوتبال در ایران</h3>
         <div class="blog-role">موسس و مدیر</div>
-        <div class="blog-count">۲ پست</div>
+        <div class="blog-count">اینم متوقف شد، نمیتونستم تنهایی اداره اش کنم دنبالش نگردید</div>
       </div>
       <span class="blog-arrow" aria-hidden="true">‹</span>
     </a>
@@ -500,7 +525,7 @@ footer{padding:30px 0 8px;text-align:center;color:rgba(255,255,255,.78);font-siz
       <div class="blog-info">
         <h3>☪✝✡ حزب خدا پرستان | The Circle of God-Worshipp ☪✝✡</h3>
         <div class="blog-role">آقا سید</div>
-        <div class="blog-count">۶ پست</div>
+        <div class="blog-count">ادمینم اینجا، مال من نیستش</div>
       </div>
       <span class="blog-arrow" aria-hidden="true">‹</span>
     </a>
@@ -509,7 +534,7 @@ footer{padding:30px 0 8px;text-align:center;color:rgba(255,255,255,.78);font-siz
 </section>
 
 <section class="section">
-  <div class="section-heading"><h2>راه‌های ارتباطی</h2></div>
+  <div class="section-heading"><h2>راه‌های ارتباطی با من  </h2></div>
 
   <div class="contacts">
 
@@ -571,8 +596,8 @@ footer{padding:30px 0 8px;text-align:center;color:rgba(255,255,255,.78);font-siz
 
   </div>
 </section>
-
-<footer>irdub.ir</footer>
+<br>
+<footer>©تمامی حقوق برای سید محسن حسینی محفوظ است.</footer>
 
 </main>
 </body>
